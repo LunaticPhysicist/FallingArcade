@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="gcm_defaultSenderId" translatable="false">570934826837</string>
+  <string name="google_storage_bucket" translatable="false">failingarcade.firebasestorage.app</string>
+  <string name="project_id" translatable="false">failingarcade</string>
+  <string name="google_api_key" translatable="false">AIzaSyADeUP-QLKQFOts5DUvpYSwuaBA4C85-o8</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyADeUP-QLKQFOts5DUvpYSwuaBA4C85-o8</string>
+  <string name="google_app_id" translatable="false">1:570934826837:android:a32d8ebe71f989ff5441dc</string>
+</resources>

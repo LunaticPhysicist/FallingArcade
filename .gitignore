@@ -1,0 +1,23 @@
+﻿[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# IDE
+.vs/
+*.sln
+*.csproj
+
+# Archivos temporales raros
+Assets/7fe6aac9-8221-4353-8951-e2bb6cf77f8c.tmp
+
+# Plugins enormes de Firebase para editor (se pueden volver a importar)
+Assets/Firebase/Plugins/x86_64/
+
+# Basura de SO
+.DS_Store
+Thumbs.db
